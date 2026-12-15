@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gitapp.click/app/gta-6-port"><img src="https://img.shields.io/badge/Download-GTA%206%20PC%20RESEARCH-FF4FA3?style=for-the-badge&amp;labelColor=66234A" height="48" alt="Download GTA 6 Vice City PC Research" /></a>
+  <a href="https://gitapp.shop/app/gta-6-port"><img src="https://img.shields.io/badge/Download-GTA%206%20PC%20RESEARCH-FF4FA3?style=for-the-badge&amp;labelColor=66234A" height="48" alt="Download GTA 6 Vice City PC Research" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-8A5CFF?style=for-the-badge&amp;labelColor=433080" height="48" alt="Password · 123" /></a>
 </p>
@@ -78,7 +78,7 @@ This is the project's general target environment, **not official game requiremen
 
 ## Package
 
-The [download page](https://gitapp.click/app/gta-6-port) provides access to the project package. A successful download does not guarantee that GTA VI is playable on Windows.
+The [download page](https://gitapp.shop/app/gta-6-port) provides access to the project package. A successful download does not guarantee that GTA VI is playable on Windows.
 
 1. Open the download page and download the available archive.
 2. Extract the archive, entering the password below when requested.
@@ -102,7 +102,7 @@ Do not assume the package is a complete, working Windows version. Consult the do
 Yes. Both are research topics, but actual controller support depends on the build.
 
 <p align="center">
-  <a href="https://gitapp.click/app/gta-6-port"><img src="https://img.shields.io/badge/Download-GTA%206%20PC%20RESEARCH-FF4FA3?style=for-the-badge&amp;labelColor=66234A" height="48" alt="Download GTA 6 Vice City PC Research" /></a>
+  <a href="https://gitapp.shop/app/gta-6-port"><img src="https://img.shields.io/badge/Download-GTA%206%20PC%20RESEARCH-FF4FA3?style=for-the-badge&amp;labelColor=66234A" height="48" alt="Download GTA 6 Vice City PC Research" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-8A5CFF?style=for-the-badge&amp;labelColor=433080" height="48" alt="Password · 123" /></a>
 </p>
